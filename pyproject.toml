@@ -124,7 +124,7 @@ predictors = [
     'torch>=2.0.1',
     'torchvision>=0.15.2',
     'layoutparser==0.3.4',
-    'transformers==4.31.0',
+    'transformers==5.10.1',
     'smashed==0.1.10',
     'pytorch-lightning>=2.0.5',
     'springs==1.13.0',
